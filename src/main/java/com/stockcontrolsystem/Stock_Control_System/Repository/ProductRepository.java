@@ -1,5 +1,6 @@
-package com.stockcontrolsystem.Stock_Control_System;
+package com.stockcontrolsystem.Stock_Control_System.Repository;
 
+import com.stockcontrolsystem.Stock_Control_System.Entity.Product;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.List;
 
