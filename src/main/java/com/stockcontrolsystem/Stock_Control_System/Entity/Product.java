@@ -1,4 +1,4 @@
-package com.stockcontrolsystem.Stock_Control_System;
+package com.stockcontrolsystem.Stock_Control_System.Entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
