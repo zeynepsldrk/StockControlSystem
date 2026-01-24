@@ -1,9 +1,6 @@
 package com.stockcontrolsystem.Stock_Control_System.Entity;
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -28,5 +25,16 @@ public class Product {
     private String imageUrl;
     private LocalDateTime createdTime;
     private LocalDateTime updatedTime;
+
+    @PrePersist
+    public void onCreate() {
+        this.createdTime = LocalDateTime.now();
+        this.updatedTime = LocalDateTime.now();
+    }
+
+    @PreUpdate
+    public void onUpdate() {
+        this.updatedTime = LocalDateTime.now();
+    }
 
 }
